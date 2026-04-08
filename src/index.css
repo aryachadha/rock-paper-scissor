@@ -1,0 +1,130 @@
+/* index.css */
+
+/* 1. Global Reset & Body Styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* 2. Container Card */
+#root > div {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 2.5rem;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 500px;
+}
+
+/* 3. Typography */
+h1 {
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* The Win/Loss Announcement */
+h1:last-of-type {
+  margin-top: 1.5rem;
+  font-size: 2.2rem;
+  color: #f9d423; /* Gold-like color for victory */
+  -webkit-text-fill-color: initial;
+  background: none;
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+h2 {
+  font-size: 1.2rem;
+  color: #94a3b8;
+  margin: 1rem 0;
+  font-weight: 400;
+}
+
+/* 4. Scoreboard Area */
+h3 {
+  font-size: 3rem;
+  margin: 1rem 0;
+  font-family: 'Courier New', monospace;
+  color: #00d2ff;
+}
+
+/* 5. The Buttons */
+button {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  font-size: 2.5rem;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 80px;
+  height: 80px;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 210, 255, 0.3);
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+/* Reset Button Specifics */
+button:nth-of-type(4) {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  color: white;
+  margin-top: 2rem;
+  padding: 12px;
+}
+
+/* 6. Stats Section (Rounds & Streaks) */
+h3:last-of-type {
+  font-size: 1rem;
+  color: #64748b;
+  margin-top: 1.5rem;
+}
+
+h4 {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  font-weight: 300;
+  margin: 5px 0;
+}
+
+/* 7. Animations */
+@keyframes popIn {
+  0% { transform: scale(0.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 400px) {
+  button {
+    width: 65px;
+    height: 65px;
+    font-size: 2rem;
+  }
+}
